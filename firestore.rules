@@ -1,0 +1,9 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Hanya 8 koleksi yang dipakai aplikasi ini. Selain itu ditolak.
+    match /{col}/{id} {
+      allow read, write: if col in ['members','attendance','settings','pengumuman','chat','rooms','imgs','tokens'];
+    }
+  }
+}
