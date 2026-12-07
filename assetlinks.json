@@ -1,8 +1,0 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.kenzolah359_creator.twa",
-        "sha256_cert_fingerprints": ["CE:E3:E8:65:11:82:56:9B:85:A3:C4:1F:FF:3C:DD:51:36:48:AF:20:5D:24:A9:2C:71:D8:8C:5A:2D:39:3C:D9"]
-      }
-    }]
