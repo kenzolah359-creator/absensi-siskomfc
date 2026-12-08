@@ -3,7 +3,6 @@
       "target": {
         "namespace": "android_app",
         "package_name": "io.github.kenzolah359_creator.twa",
-        "sha256_cert_fingerprints": ["CE:E3:E8:65:11:82:56:9B:85:A3:C4:1F:FF:3C:DD:51:36:48:AF:20:5D:24:A9:2C:71:D8:8C:5A:2D:39:3C:D9"]
+        "sha256_cert_fingerprints": ["29:71:7D:CE:DC:37:3B:74:EE:23:37:A6:B7:75:B3:27:AF:79:47:AB:DA:2A:21:96:F3:43:A5:35:94:8D:E8:D0"]
       }
     }]
-
